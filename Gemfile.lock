@@ -7,8 +7,8 @@ GIT
 
 GIT
   remote: https://gitlab.com/pasosdeJesus/msip.git
-  revision: 577e59e44e93ed0689d4316daf6b99d2cdfbf385
-  branch: v2.2
+  revision: 6741be15b543a8ce6317c0a060eb0addf06391fd
+  branch: v2.2r3.4
   specs:
     msip (2.2.0)
       cancancan (~> 3)
