@@ -73,7 +73,7 @@ gem "will_paginate"             # Pagina listados
 # lógico y no alfabetico como las gemas anteriores)
 gem "msip", # Motor generico
   git: "https://gitlab.com/pasosdeJesus/msip.git",
-  branch: "v2.2"
+  branch: "v2.2r3.4"
 # path: "../msip-2.2"
 
 group :development, :test do
